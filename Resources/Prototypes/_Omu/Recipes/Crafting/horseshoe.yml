@@ -6,3 +6,15 @@
   targetNode: shoe
   category: construction-category-misc
   objectType: Item
+
+- type: construction
+  id: HorseshoePin
+  graph: HorseshoePin
+  startNode: start
+  targetNode: pin
+  category: construction-category-misc
+  objectType: Structure
+  placementMode: SnapgridCenter
+  canBuildInImpassable: false
+  conditions:
+  - !type:TileNotBlocked

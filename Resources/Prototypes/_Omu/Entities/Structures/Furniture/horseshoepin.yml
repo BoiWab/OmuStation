@@ -36,6 +36,9 @@
       map: [ "pin_7" ]
       visible: false
   - type: InteractionOutline
+  - type: Construction
+    graph: HorseshoePin
+    node: pin
   - type: Damageable
     damageContainer: Inorganic
     damageModifierSet: Metallic
