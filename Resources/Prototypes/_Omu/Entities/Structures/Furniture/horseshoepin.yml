@@ -1,16 +1,17 @@
 ﻿
 - type: entity
-  parent: [ BoxCardboard, BaseBagOpenClose ]
   id: HorseshoePin
   name: Horseshoe Pin
   description: Its a stick in the ground
+  parent: BaseStructure
   components:
   - type: Sprite
     sprite: _Omu/Objects/Fun/horseshoes.rsi
     state: pin_empty
+    snapCardinals: true
+    drawdepth: Objects
+    noRot: true
     layers:
-    - state: pin_empty
-      map: [ "pin_empty" ]
     - state: pin_empty
       map: [ "pin_empty" ]
     - state: pin_1
@@ -31,16 +32,68 @@
     - state: pin_6
       map: ["pin_6"]
       visible: false
+    - state: pin_7
+      map: [ "pin_7" ]
+      visible: false
+  - type: InteractionOutline
+  - type: Damageable
+    damageContainer: Inorganic
+    damageModifierSet: Metallic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 20
+      behaviors:
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+    - trigger:
+        !type:DamageTrigger
+        damage: 10
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 0
+            max: 1
+      - !type:EmptyAllContainersBehaviour
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalBreak
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.25,0.25,0.25"
+        density: 60
+        hard: false
+        mask:
+        - MachineMask
+        layer:
+        - MidImpassable
+        - LowImpassable
   - type: Storage
     grid:
-    - 0,0,5,0
+    - 0,0,6,0
     whitelist:
       tags:
-      - Donut
+      - Horseshoe
     heldPrefix: box
+    hideStackVisualsWhenClosed: false
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
   - type: ItemCounter
     count:
-      tags: [Donut]
+      tags: [Horseshoe]
     composite: true
     layerStates:
     - pin_1
@@ -49,4 +102,5 @@
     - pin_4
     - pin_5
     - pin_6
+    - pin_7
   - type: Appearance
