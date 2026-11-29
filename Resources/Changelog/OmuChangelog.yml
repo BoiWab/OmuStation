@@ -10613,3 +10613,102 @@ Entries:
         500 spesos.
   id: 1354
   time: '2026-11-25T20:05:17.0000000+00:00'
+- author: Andyspins
+  changes:
+    - type: Tweak
+      message: >-
+        Increase chaos build-up in the new SecretDoublePlus game rule, which
+        should lead to fewer green shifts.
+  id: 1355
+  time: '2026-11-26T04:16:56.0000000+00:00'
+- author: BoiWab
+  changes:
+    - type: Fix
+      message: 'Vulpkanin snout markings no longer clip through some headwear. '
+  id: 1356
+  time: '2026-11-26T16:26:29.0000000+00:00'
+- author: Andyspins
+  changes:
+    - type: Tweak
+      message: >-
+        Reduced some antags chaos generation in SecretDoublePlus, which should
+        lead to more midround spawns in some cases
+  id: 1357
+  time: '2026-11-26T16:40:02.0000000+00:00'
+- author: Duuckie
+  changes:
+    - type: Tweak
+      message: >-
+        Security Prybars no longer come in Security/Blueshield Officer survival
+        boxes; the SecTech instead stocks 8 prybars.
+    - type: Tweak
+      message: Security Prybars can pry powered firelocks.
+  id: 1358
+  time: '2026-11-26T18:19:37.0000000+00:00'
+- author: TheGreatNacho
+  changes:
+    - type: Fix
+      message: >-
+        Typo in Engineering Guidebook for BZ changed from nitroux oxide to
+        nitrous oxide.
+  id: 1359
+  time: '2026-11-26T18:20:54.0000000+00:00'
+- author: nazulinnn
+  changes:
+    - type: Add
+      message: Adds a new arcade cabinet.
+  id: 1360
+  time: '2026-11-27T05:33:32.0000000+00:00'
+- author: Andyspins
+  changes:
+    - type: Tweak
+      message: >-
+        When running the SecretDoublePlus game rule, chaotic midround events and
+        cargo drops are more common than before.
+  id: 1361
+  time: '2026-11-27T17:55:38.0000000+00:00'
+- author: Aureu-K
+  changes:
+    - type: Tweak
+      message: Removed Natural Lone Xeno Spawns
+    - type: Tweak
+      message: Halved chance of Colossus appearing
+    - type: Add
+      message: Mason Mald Pr fulfilled
+  id: 1362
+  time: '2026-11-28T21:26:54.0000000+00:00'
+- author: Natch
+  changes:
+    - type: Add
+      message: >-
+        Added billiards tables and cues. Build them from wood and green carpet
+        and have fun with five game types!
+  id: 1363
+  time: '2026-11-28T23:37:30.0000000+00:00'
+- author: Andyspins
+  changes:
+    - type: Add
+      message: >-
+        Admins can now directly modify the chaos score when using
+        SecretDoublePlus, allowing them to influence the likely severity of
+        mid-round events.
+  id: 1364
+  time: '2026-11-28T23:47:24.0000000+00:00'
+- author: nazulinnn
+  changes:
+    - type: Fix
+      message: >-
+        The new arcade cabinet's order approval no longer pops up at every
+        department's request console.
+    - type: Tweak
+      message: You cannot refuse the new arcade cabinet.
+  id: 1365
+  time: '2026-11-29T00:15:21.0000000+00:00'
+- author: feistyfedora
+  changes:
+    - type: Tweak
+      message: Diona vine markings are now greyscaled for better colorization.
+    - type: Add
+      message: Diona now has a new eye-variant for the Vine Short/Long marking.
+  id: 1366
+  time: '2026-11-29T04:35:30.0000000+00:00'
