@@ -1,0 +1,8 @@
+﻿
+- type: construction
+  id: HorseshoeShoe
+  graph: HorseshoeShoe
+  startNode: start
+  targetNode: shoe
+  category: construction-category-misc
+  objectType: Item

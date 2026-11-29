@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Made by BoiWab for Omustation",
+    "size": {
+        "x": 16,
+        "y": 16
+    },
+    "states": [
+        {
+            "name": "icon"
+        },
+        {
+            "name": "pin_empty",
+            "directions": 1
+        },
+        {
+            "name": "pin_1",
+            "directions": 1
+        },
+        {
+            "name": "pin_2",
+            "directions": 1
+        },
+        {
+            "name": "pin_3",
+            "directions": 1
+        },
+        {
+            "name": "pin_4",
+            "directions": 1
+        },
+        {
+            "name": "pin_5",
+            "directions": 1
+        },
+        {
+            "name": "pin_6",
+            "directions": 1
+        },
+        {
+            "name": "pin_7",
+            "directions": 1
+        }
+    ]
+}

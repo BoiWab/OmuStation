@@ -1,0 +1,41 @@
+﻿- type: entity
+  parent: BaseItem
+  id: HorseshoeShoe
+  name: Horseshoe
+  description: A bent strip of metal supposed to be used to increase the durability of hooves, but nowadays used mostly for bar games.
+  components:
+  - type: Sprite
+    sprite: _Omu/Objects/Fun/horseshoes.rsi
+    state: icon
+  - type: EmitSoundOnPickup
+    sound:
+      path: /Audio/_Goobstation/Items/handling/wrench_pickup.ogg
+      params:
+        volume: -2
+  - type: EmitSoundOnDrop
+    sound:
+      path: /Audio/Items/wrench_drop.ogg
+      params:
+        volume: -2
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Items/wrench_drop.ogg
+  - type: Item
+    size: Small
+  - type: MeleeWeapon
+    animationRotation: 225 # WWDP
+    wideAnimationRotation: 135
+    attackRate: 1.5
+    damage:
+      types:
+        Blunt: 4.5
+    soundHit:
+      collection: MetalThud
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 100
+  - type: Construction
+    graph: HorseshoeShoe
+    node: shoe
+
+

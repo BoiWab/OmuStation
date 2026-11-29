@@ -1,0 +1,13 @@
+﻿- type: constructionGraph
+  id: HorseshoeShoe
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: shoe
+      steps:
+      - material: MetalRod
+        amount: 1
+        doAfter: 3
+  - node: shoe
+    entity: HorseshoeShoe
